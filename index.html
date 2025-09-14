@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Asrama ITERA</title>
+</head>
+<body>
+    <header>
+        <img src="/img/Logoitera.png" alt="Logo ITERA" width="100" height="100">
+        <img src="/img/Asrama.png" alt="Logo ITERA" width="100" height="100">
+        <h1>Sistem Pendaftaran Asrama ITERA</h1>
+        <p>Institut Teknologi Sumatera</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#pendaftaran">Pendaftaran</a></li>
+            <li><a href="#fasilitas">Fasilitas</a></li>
+            <li><a href="#informasi">Informasi</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="beranda">
+            <h2>Selamat Datang di Asrama ITERA</h2>
+            <img src="/img/kegiatan.jpg" alt="Gedung Asrama ITERA" width="300" height="300">
+            <p>Asrama ITERA menyediakan tempat tinggal yang nyaman dan aman bagi mahasiswa dengan fasilitas lengkap dan lingkungan yang kondusif untuk belajar.</p>
+            
+            <article>
+                <h3>Mengapa Memilih Asrama ITERA?</h3>
+                <img src="/img/Asrama.png" alt="Mahasiswa di Asrama" width="200" height="200">
+                <ul>
+                    <li>Lokasi strategis di dalam kampus</li>
+                    <li>Fasilitas lengkap dan modern</li>
+                    <li>Keamanan 24 jam</li>
+                    <li>Lingkungan belajar yang kondusif</li>
+                    <li>Biaya terjangkau</li>
+                </ul>
+            </article>
+        </section>
+
+        <section id="pendaftaran">
+            <h2>Form Pendaftaran Asrama</h2>
+            <form>
+                <h3>Data Pribadi</h3>
+                <label for="nama">Nama Lengkap:</label>
+                <input type="text" id="nama" name="nama" required>
+                
+                <label for="nim">NIM:</label>
+                <input type="text" id="nim" name="nim" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="telepon">Nomor Telepon:</label>
+                <input type="tel" id="telepon" name="telepon" required>
+                
+                <label for="jenis_kelamin">Jenis Kelamin:</label>
+                <select id="jenis_kelamin" name="jenis_kelamin" required>
+                    <option value="">Pilih Jenis Kelamin</option>
+                    <option value="laki-laki">Laki-laki</option>
+                    <option value="perempuan">Perempuan</option>
+                </select>
+                
+                <h4>Alamat Asal</h4>
+                <label for="alamat">Alamat Lengkap:</label>
+                <textarea id="alamat" name="alamat" rows="3" required></textarea>
+                
+                <label for="kota">Kota:</label>
+                <input type="text" id="kota" name="kota" required>
+                
+                <label for="provinsi">Provinsi:</label>
+                <input type="text" id="provinsi" name="provinsi" required>
+                
+                <h4>Data Akademik</h4>
+                <label for="fakultas">Fakultas:</label>
+                <select id="fakultas" name="fakultas" required>
+                    <option value="">Pilih Fakultas</option>
+                    <option value="teknik">Fakultas Teknik</option>
+                    <option value="sains">Fakultas Sains</option>
+                    <option value="bisnis">Fakultas Bisnis</option>
+                </select>
+                
+                <label for="jurusan">Program Studi:</label>
+                <input type="text" id="jurusan" name="jurusan" required>
+                
+                <label for="angkatan">Tahun Angkatan:</label>
+                <input type="number" id="angkatan" name="angkatan" min="2020" max="2025" required>
+                
+                <h4>Pilihan Kamar</h4>
+                <label for="tipe_kamar">Tipe Kamar:</label>
+                <select id="tipe_kamar" name="tipe_kamar" required>
+                    <option value="">Pilih Tipe Kamar</option>
+                    <option value="single">Single Room</option>
+                    <option value="double">Double Room</option>
+                    <option value="triple">Triple Room</option>
+                </select>
+                
+                <label for="lantai">Preferensi Lantai:</label>
+                <select id="lantai" name="lantai">
+                    <option value="">Tidak Ada Preferensi</option>
+                    <option value="1">Lantai 1</option>
+                    <option value="2">Lantai 2</option>
+                    <option value="3">Lantai 3</option>
+                    <option value="4">Lantai 4</option>
+                </select>
+                
+                <h4>Dokumen Pendukung</h4>
+                <label for="foto">Pas Foto 3x4:</label>
+                <input type="file" id="foto" name="foto" accept="image/*" required>
+                
+                <label for="ktp">Scan KTP/Kartu Identitas:</label>
+                <input type="file" id="ktp" name="ktp" accept="image/*,application/pdf" required>
+                
+                <label for="surat_sehat">Surat Keterangan Sehat:</label>
+                <input type="file" id="surat_sehat" name="surat_sehat" accept="image/*,application/pdf" required>
+                
+                <input type="checkbox" id="persetujuan" name="persetujuan" required>
+                <label for="persetujuan">Saya menyetujui syarat dan ketentuan yang berlaku</label>
+                
+                <button type="submit">Daftar Sekarang</button>
+            </form>
+        </section>
+
+        <section id="fasilitas">
+            <h2>Fasilitas Asrama</h2>
+            <img src="img/Fasilitas.png" alt="Fasilitas Asrama" width="400" height="250">
+            
+            <table border="1">
+                <caption>Daftar Fasilitas dan Layanan Asrama ITERA</caption>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Fasilitas</th>
+                        <th>Lokasi</th>
+                        <th>Jam Operasional</th>
+                        <th>Keterangan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Kamar Tidur</td>
+                        <td>Setiap Lantai</td>
+                        <td>24 Jam</td>
+                        <td>AC, Lemari, Kasur, Meja Belajar</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Kamar Mandi</td>
+                        <td>Setiap Lantai</td>
+                        <td>24 Jam</td>
+                        <td>Air Panas, Shower</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Ruang Belajar Bersama</td>
+                        <td>Lantai 1</td>
+                        <td>06:00 - 21:00</td>
+                        <td>WiFi, Proyektor, Whiteboard</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Laundry</td>
+                        <td>Lantai Dasar</td>
+                        <td>06:00 - 21:00</td>
+                        <td>Mesin Cuci, Pengering</td>
+                    </tr>
+                    
+                    <tr>
+                        <td>6</td>
+                        <td>Ruang Olahraga</td>
+                        <td>Lantai Dasar</td>
+                        <td>05:00 - 21:00</td>
+                        <td>Fitness, Tenis Meja</td>
+                    </tr>
+                    
+                    <tr>
+                        <td>8</td>
+                        <td>Security</td>
+                        <td>Lobby</td>
+                        <td>24 Jam</td>
+                        <td>Keamanan dan Informasi</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <aside>
+            <h3>Informasi Penting</h3>
+            <h4>Persyaratan Pendaftaran</h4>
+            <ul>
+                <li>Mahasiswa aktif ITERA</li>
+                <li>Belum memiliki tempat tinggal di Lampung Selatan</li>
+                <li>Melengkapi dokumen yang diperlukan</li>
+                <li>Membayar biaya pendaftaran</li>
+            </ul>
+            
+            <h4>Biaya Asrama</h4>
+            <ul>
+                <li>Single Room: Rp 800.000/bulan</li>
+                <li>Double Room: Rp 600.000/bulan</li>
+                <li>Triple Room: Rp 450.000/bulan</li>
+                <li>Biaya Pendaftaran: Rp 100.000 (sekali bayar)</li>
+            </ul>
+            
+            <h4>Jadwal Pendaftaran</h4>
+            <ul>
+                <li>Gelombang 1: 1-15 Juli 2024</li>
+                <li>Gelombang 2: 16-31 Juli 2024</li>
+                <li>Gelombang 3: 1-15 Agustus 2024</li>
+            </ul>
+        </aside>
+
+        <section id="informasi">
+            <h2>Berita dan Pengumuman</h2>
+            
+            <article>
+                <h3>Pembukaan Pendaftaran Asrama Tahun Akademik 2024/2025</h3>
+                <p><strong>Tanggal:</strong> 25 Juni 2024</p>
+                <p>Pendaftaran asrama untuk tahun akademik 2024/2025 telah dibuka. Mahasiswa baru dan lama dapat mendaftar melalui sistem online ini. Kuota terbatas, daftar segera!</p>
+            </article>
+            
+            <article>
+                <h4>Renovasi Fasilitas Asrama Selesai</h4>
+                <img src="img/renovasi.png" alt="Renovasi Asrama" width="200" height="150">
+                <p><strong>Tanggal:</strong> 20 Juni 2024</p>
+                <p>Renovasi kamar mandi dan ruang belajar bersama telah selesai dilaksanakan. Fasilitas baru siap digunakan untuk penghuni asrama.</p>
+            </article>
+            
+            <article>
+                <h5>Workshop Manajemen Waktu untuk Penghuni Asrama</h5>
+                <img src="img/acara.png" alt="Workshop Mahasiswa" width="300" height="150">
+                <p><strong>Tanggal:</strong> 15 Juni 2024</p>
+                <p>Akan diadakan workshop manajemen waktu khusus untuk penghuni asrama pada tanggal 30 Juni 2024. Pendaftaran dibuka hingga 28 Juni 2024.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <h3>Kontak Kami</h3>
+        
+        <address>
+            <p><strong>Alamat:</strong> Jl. Terusan Ryacudu, Way Hui, Jati Agung, Lampung Selatan 35365</p>
+            <p><strong>Telepon:</strong> (0721) 8030188</p>
+            <p><strong>Email:</strong> asrama@itera.ac.id</p>
+            <p><strong>Website:</strong> https://itera.ac.id</p>
+        </address>
+        
+        <p>&copy; 2024 Institut Teknologi Sumatera. Semua hak dilindungi.</p>
+        
+        <h6>Jam Pelayanan Administrasi</h6>
+        <p>Senin - Jumat: 08:00 - 16:00 WIB<br>
+        Sabtu: 08:00 - 12:00 WIB<br>
+        Minggu: Tutup</p>
+    </footer>
+</body>
+</html>
